@@ -1,0 +1,142 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page background */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #eef2f7, #dfe6ee);
+}
+
+/* Main container */
+.container {
+    width: 380px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;
+}
+
+/* Input section */
+.addTask {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.addTask input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+    transition: border 0.2s ease;
+}
+
+.addTask input:focus {
+    border-color: #4a90e2;
+}
+
+/* Button */
+.addTask button {
+    padding: 10px 14px;
+    border: none;
+    background: #4a90e2;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.addTask button:hover {
+    background: #357bd8;
+}
+
+.addTask button:active {
+    transform: scale(0.96);
+}
+
+/* Task list */
+ul {
+    list-style: none;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+/* Individual task */
+li {
+    padding: 10px 12px;
+    background: #f7f9fc;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.2s ease;
+}
+
+li:hover {
+    background: #eef3f8;
+}
+/* Button base style */
+li button {
+    margin-left: 8px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* Toggle button default (Incomplete) */
+.toggle-btn.incomplete {
+    background: #e8f1ff;
+    color: #2f6fed;
+}
+
+.toggle-btn.incomplete:hover {
+    background: #d7e6ff;
+}
+
+/* Toggle button when completed */
+.toggle-btn.completed {
+    background: #e6f7ed;
+    color: #1e874b;
+}
+
+.toggle-btn.completed:hover {
+    background: #d4f2df;
+}
+
+/* Delete button */
+.delete-btn {
+    background: #ffe9e9;
+    color: #c0392b;
+}
+
+.delete-btn:hover {
+    background: #ffd6d6;
+}
